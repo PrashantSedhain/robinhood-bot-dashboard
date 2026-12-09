@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08 16:05 ET",
-  "generated_at": "2026-12-08T21:05:36.749795Z",
+  "updated_at": "2026-12-09 08:40 ET",
+  "generated_at": "2026-12-09T13:40:05.284172Z",
   "market_open": false,
   "market_session": {
     "calendar_id": "XNYS",
-    "open_at": "2026-12-08T14:30:00Z",
-    "close_at": "2026-12-08T21:00:00Z",
+    "open_at": "2026-12-09T14:30:00Z",
+    "close_at": "2026-12-09T21:00:00Z",
     "session_type": "REGULAR",
     "source_version": "NYSE-HOLIDAYS-AND-TRADING-HOURS-2026"
   },
