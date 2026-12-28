@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-25 16:05 ET",
-  "generated_at": "2026-12-25T21:05:21.715168Z",
+  "updated_at": "2026-12-28 08:40 ET",
+  "generated_at": "2026-12-28T13:40:05.236816Z",
   "market_open": false,
-  "market_session": null,
+  "market_session": {
+    "calendar_id": "XNYS",
+    "open_at": "2026-12-28T14:30:00Z",
+    "close_at": "2026-12-28T21:00:00Z",
+    "session_type": "REGULAR",
+    "source_version": "NYSE-HOLIDAYS-AND-TRADING-HOURS-2026"
+  },
   "execution_mode": "LIVE",
   "collection_status": "DEGRADED",
   "collection_reason": "ACCOUNT_UNAVAILABLE",
